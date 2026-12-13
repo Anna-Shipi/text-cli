@@ -39,7 +39,7 @@
 - Python 3.10 или выше
 - Внешние библиотеки не требуются (только стандартная библиотека)
 - ```bash 
-  git clone [https://github.com/Anna-Shipi/text-cli.git](https://github.com/Anna-Shipi/text-cli.git)
+  git clone https://github.com/Anna-Shipi/text-cli.git
   cd text-cli
   ```
 
