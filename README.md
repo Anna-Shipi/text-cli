@@ -38,7 +38,10 @@
 ## Установка и требования к Python
 - Python 3.10 или выше
 - Внешние библиотеки не требуются (только стандартная библиотека)
-- ```git clone [https://github.com/Anna-Shipi/text-cli.git](https://github.com/Anna-Shipi/text-cli.git) cd text-cli```
+- ```bash 
+  git clone [https://github.com/Anna-Shipi/text-cli.git](https://github.com/Anna-Shipi/text-cli.git)
+  cd text-cli
+  ```
 
 ## Примеры запуска
 
